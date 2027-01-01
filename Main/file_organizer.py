@@ -3,7 +3,7 @@
 # Moves or copies files from source to organized destination folders
 # Features: Copy/Move toggle, Undo log, Dry run preview, Watch folder, Cloud drive support, Hash duplicate detection
 #**Created by Soumit Santra**  
-# © 2026 File Organizer. All rights reserved.
+# © 2027 File Organizer. All rights reserved.
 
 import os
 import shutil
