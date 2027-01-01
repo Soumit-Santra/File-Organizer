@@ -6,7 +6,7 @@
 ![Status](https://img.shields.io/badge/Status-Active-success)
 
 **Created by Soumit Santra**  
-© 2026 File Organizer. All rights reserved.
+© 2027 File Organizer. All rights reserved.
 
 ---
 
